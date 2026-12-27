@@ -1,4 +1,4 @@
-# Minutes for Speakr Ã¢â‚¬â€œ Linux
+# Minutes for Speakr – Linux
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Linux](https://img.shields.io/badge/Linux-amd64-orange.svg)](#install)
@@ -7,7 +7,7 @@
 
 An unofficial Linux desktop client for your self-hosted [Speakr](https://github.com/learnedmachine/speakr) server. Record meetings, upload audio and review transcripts and summaries in one place.
 
-This independent Linux port is based on [Minutes for Speakr](https://github.com/Inrego/Minutes-for-Speakr), created by **RenÃƒÂ© Scott Simonsen (Inrego)**. It adds Linux recording, desktop integration and Debian packaging. For the original Android, iOS and Windows project, visit the upstream repository.
+This independent Linux port is based on [Minutes for Speakr](https://github.com/Inrego/Minutes-for-Speakr), created by **René Scott Simonsen (Inrego)**. It adds Linux recording, desktop integration and Debian packaging. For the original Android, iOS and Windows project, visit the upstream repository.
 
 This Linux adaptation is maintained primarily for my own use, with substantial help from AI. I share it in the hope it may be useful to others; feedback is welcome.
 
@@ -77,7 +77,7 @@ The Linux release workflow builds tagged versions, validates the package and pub
 
 ## Credits and license
 
-- **Original application:** [Inrego/Minutes-for-Speakr](https://github.com/Inrego/Minutes-for-Speakr) by RenÃƒÂ© Scott Simonsen, MIT licensed. This port derives from upstream 0.3.1 (commit [261b820](https://github.com/Inrego/Minutes-for-Speakr/commit/261b820fb12960a89cd0617b8692e477c40577ef)).
+- **Original application:** [Inrego/Minutes-for-Speakr](https://github.com/Inrego/Minutes-for-Speakr) by René Scott Simonsen, MIT licensed. This port derives from upstream 0.3.1 (commit [261b820](https://github.com/Inrego/Minutes-for-Speakr/commit/261b820fb12960a89cd0617b8692e477c40577ef)).
 - **Speakr server:** [learnedmachine/speakr](https://github.com/learnedmachine/speakr), a separate upstream project.
 - **Linux port:** DoubtfulTurnip.
 - **Bundled fonts:** Inter Tight, Source Serif 4 and JetBrains Mono; original notices are in [assets/fonts](assets/fonts).
