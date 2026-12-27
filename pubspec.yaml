@@ -111,7 +111,7 @@ flutter:
   # Bundled OFL fonts. Registered per static weight/style so `fontWeight` /
   # `fontStyle` resolve to a real face instead of being synthesised. Only the
   # weights lib/theme/typography.dart and its call sites actually ask for are
-  # shipped â€” see assets/fonts/README.md before adding one.
+  # shipped — see assets/fonts/README.md before adding one.
   fonts:
     - family: Source Serif 4
       fonts:
@@ -156,6 +156,6 @@ flutter_launcher_icons:
   min_sdk_android: 21
 
   # Windows icon is generated directly by tools/build_icon_sources.dart so
-  # we can embed multiple sub-image sizes (16/24/32/48/64/128/256) â€” each
+  # we can embed multiple sub-image sizes (16/24/32/48/64/128/256) — each
   # rendered fresh from the SVG primitives rather than downscaled from a
   # single source. flutter_launcher_icons would only embed one size.
